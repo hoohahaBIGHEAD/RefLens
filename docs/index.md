@@ -4,7 +4,7 @@
 
 **Chung-Ang University, Seoul, Republic of Korea**
 
-[**Project Page**](https://hoohahabighead.github.io/RefLens/) | [**Code**](https://github.com/hoohahaBIGHEAD/RefLens)
+[**Project Page**](https://hoohahabighead.github.io/RefLens/) | [**Paper Analysis Site (Try analysis here)**](https://reflens.web.app/) | [**Code (All code will be released in July)**](https://github.com/hoohahaBIGHEAD/RefLens)
 
 ---
 
@@ -44,4 +44,4 @@ We evaluated 20 language models on the SciCite benchmark for citation intent cla
 | 20   | LLaMA 3.2 – 1B        | 45.44    |
 
 ---
-*Please visit our [project page](https://hoohahabighead.github.io/RefLens/) for more information.*
+*Please visit our [project page](https://hoohahabighead.github.io/RefLens/) or try an analysis at our [paper analysis site](https://reflens.web.app/).*
