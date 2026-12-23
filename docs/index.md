@@ -1,15 +1,23 @@
-# RefLens: Evidence-Grounded Citation Checking with Multi-Agent LLM Framework
+# RefLens: End-to-End Evidence-Grounded Citation Verification with LLM Agents
 
-**SeungHoo Lee, JuneHyoung Kwon, Jooweon Choi, Jungmin Yun, Seunguk Yu, Yoonji Lee, Jinhee Jang and YoungBin Kim**
+**SeungHoo Lee, JuneHyoung Kwon, Jooweon Choi, JungMin Yun, Seunguk Yu, Yoonji Lee, Jinhee Jang, and YoungBin Kim**
 
-**Chung-Ang University, Seoul, Republic of Korea**
+Chung-Ang University, Seoul, Republic of Korea
 
-[**Project Page**](https://hoohahabighead.github.io/RefLens/) | [**Paper Analysis Site (Ask analysis here)**](https://reflens.web.app/) | [**Code**](https://github.com/hoohahaBIGHEAD/RefLens-app)
+**AAAI 2026 · System Demonstrations**  
+*Proceedings of the AAAI Conference on Artificial Intelligence*, 40(48), 41625–41627. Published March 14, 2026.  
+[doi.org/10.1609/aaai.v40i48.42361](https://doi.org/10.1609/aaai.v40i48.42361)
+
+[**AAAI publication**](https://ojs.aaai.org/index.php/AAAI/article/view/42361) · [**PDF**](https://ojs.aaai.org/index.php/AAAI/article/download/42361/46322) · [**AAAI demo video**](https://ojs.aaai.org/index.php/AAAI/article/view/42361/46619)  
+[**Code**](https://github.com/hoohahaBIGHEAD/RefLens-app) · [**Paper analysis site**](https://reflens.web.app/)
 
 ---
 
-### **Abstract**
-Accurate citation is vital to scholarly research credibility, yet 11-41% of papers contain reference errors, undermining research reproducibility and overloading reviewers. Current citation management tools rely on derived information, exposing users to hallucination risks and failing to provide comprehensive end-to-end verification. We present RefLens, a flexible modular multi-agent framework that leverages large language models for automated citation verification through two key innovations: (1) *Complete Workflow Integration* that automates the entire pipeline from PDF parsing to validation reports, and (2) *Evidence-Grounded Verification* that anchors all decisions in direct quotes from original source documents rather than summaries. Our evaluation shows that commercial LLMs outperform open-source models by 4-5% $F_{1}$ on SciCite, and a 35-participant study gave RefLens average ratings ≥ 4.15 out of 5 across value, trust, usability, and adoption intention. To the best of our knowledge, RefLens represents the first end-to-end automated system for comprehensive citation validation, combining technical excellence with practical utility for a wide range of academic workflows.
+### Overview
+
+RefLens checks citations in a paper against the original sources. It pairs each citation with the relevant passages so readers can inspect the evidence for themselves. An interactive report brings these checks together for the full paper.
+
+In the study reported at AAAI 2026, 35 participants rated RefLens on a five-point scale. Mean scores were 4.34 for overall value, 4.15 for information quality and trust, 4.19 for usability, and 4.28 for adoption intention.
 
 ### **Framework Architecture**
 ![image](https://github.com/user-attachments/assets/5b9f0932-86c6-4eb4-8bc1-c09904f927a7)
@@ -17,7 +25,7 @@ Accurate citation is vital to scholarly research credibility, yet 11-41% of pape
 
 ---
 
-### **Key Results**
+### Supplementary experiment on citation intent
 We evaluated 20 language models on the SciCite benchmark for citation intent classification. Commercial models consistently demonstrated a performance advantage over open-source alternatives, informing our decision to use a hybrid architecture in RefLens for maximum accuracy and accessibility.
 
 | Rank | Model                 | F1-Score |
@@ -44,4 +52,5 @@ We evaluated 20 language models on the SciCite benchmark for citation intent cla
 | 20   | LLaMA 3.2 – 1B        | 45.44    |
 
 ---
-*Please visit our [project page](https://hoohahabighead.github.io/RefLens/) or try an analysis at our [code](https://github.com/hoohahaBIGHEAD/RefLens-app).*
+
+[Read the published paper](https://ojs.aaai.org/index.php/AAAI/article/download/42361/46322) · [Watch the demonstration](https://ojs.aaai.org/index.php/AAAI/article/view/42361/46619) · [Browse the code](https://github.com/hoohahaBIGHEAD/RefLens-app)
